@@ -1,4 +1,3 @@
-# 怎么同步时间？
 ## 安装ntp服务的软件包
 `yum install ntp`
 ## 启动ntp服务
